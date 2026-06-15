@@ -1,4 +1,5 @@
 ---
+order: 5
 chapter: 4
 part: "Customization"
 title: "Light and dark themes"

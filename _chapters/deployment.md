@@ -1,4 +1,5 @@
 ---
+order: 7
 chapter: 6
 part: "Publishing"
 title: "Printing and deployment"

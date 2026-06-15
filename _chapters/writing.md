@@ -1,4 +1,5 @@
 ---
+order: 3
 chapter: 2
 part: "Getting Started"
 title: "Writing content"

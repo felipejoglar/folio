@@ -1,4 +1,5 @@
 ---
+order: 1
 part: "Preface"
 title: "About this template"
 ---

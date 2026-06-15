@@ -1,4 +1,5 @@
 ---
+order: 2
 chapter: 1
 part: "Getting Started"
 title: "Project structure"
@@ -30,6 +31,7 @@ The YAML block at the top of each chapter defines its metadata:
 
 ```yaml
 ---
+order: 2
 chapter: 1
 part: "Getting Started"
 title: "Project structure"
@@ -41,8 +43,9 @@ sections:
 
 | Key        | Type   | Purpose                                                        |
 |------------|--------|---------------------------------------------------------------|
-| `chapter`  | number | Orders chapters across the whole book. Omit it for unnumbered front matter like the preface. |
-| `part`     | string | Groups chapters into a book *part* (a heading in the TOC).     |
+| `order`    | number | Sequences every page across the whole book — chapters *and* unnumbered pages. Drives reading order, "Next" links, and the TOC. |
+| `chapter`  | number | The chapter number shown as the "Chapter N" label. Omit it for unnumbered pages like a preface, appendix, or glossary. |
+| `part`     | string | Groups pages into a book *part* (a heading in the TOC).        |
 | `title`    | string | The chapter title, shown in the header, TOC, and `<title>` tag.|
 | `sections` | list   | Section names used to build the in-page index, the sidebar links, and anchor URLs. |
 
@@ -53,25 +56,32 @@ sections:
 
 ## Parts and ordering
 
-Two front-matter keys work together to organize the book:
+Reading order and chapter numbers are **two separate things**:
 
-- **`chapter`** sorts every chapter numerically. Make the numbers globally
-  sequential (1, 2, 3 …) so the parts also appear in the right order.
-- **`part`** groups consecutive chapters under a shared heading in the table of
+- **`order`** sequences *every* page in the book — front matter, chapters, and
+  back matter alike. Make the numbers globally sequential (1, 2, 3 …) so pages
+  and parts appear in the right order.
+- **`chapter`** is only the "Chapter N" label. Pages without it (a preface,
+  appendix, or glossary) simply show no number.
+- **`part`** groups consecutive pages under a shared heading in the table of
   contents.
 
-Chapters **without** a `chapter` number sort first, which is how the preface
-appears before Chapter 1. A part named `"Preface"` (or a chapter with no part)
-shows a divider instead of a part title in the table of contents.
+Because `order` is what sorts the book, you can place **unnumbered pages at the
+start *or* the end** — front matter before Chapter 1, and back matter such as a
+conclusion, appendix, or glossary after the last chapter. A part named
+`"Preface"` (or a page with no part) shows a divider instead of a part title in
+the table of contents.
 
 ```
-Preface                    ← no `chapter`, no part title (just a rule)
+Preface                    ← order 1, no `chapter` (front matter)
 Part: Getting Started
-  Chapter 1  Project structure
-  Chapter 2  Writing content
+  Chapter 1  Project structure    ← order 2, chapter 1
+  Chapter 2  Writing content      ← order 3, chapter 2
 Part: Customization
-  Chapter 3  Styling and CSS architecture
+  Chapter 3  Customizing the look ← order 4, chapter 3
   …
+Part: Appendix
+  Glossary                 ← order 8, no `chapter` (back matter)
 ```
 
 ## Cover page and config

@@ -13,8 +13,8 @@ layout: default
 <div class="content" data-controller="bookmark" data-bookmark-id="{{ "/" | relative_url }}">
   {{ content }}
 
-  {%- assign sorted_chapters = site.chapters | sort: "chapter" -%}
-  {%- assign first_chapter = sorted_chapters | where_exp: "c", "c.chapter" | first -%}
+  {%- assign sorted_chapters = site.chapters | sort: "order" -%}
+  {%- assign first_chapter = sorted_chapters | first -%}
   {% if first_chapter %}
   <p><a class="button" data-bookmark-target="button" data-bookmark-continue-text="{{ site.resume.continue_text }}" href="{{ first_chapter.url | relative_url }}">{{ site.resume.start_text }}</a></p>
   {% endif %}

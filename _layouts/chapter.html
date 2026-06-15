@@ -2,7 +2,7 @@
 layout: default
 ---
 
-{%- assign sorted = site.chapters | sort: "chapter" -%}
+{%- assign sorted = site.chapters | sort: "order" -%}
 {%- for c in sorted -%}
   {%- if c.url == page.url -%}
     {%- assign currIndex = forloop.index0 -%}

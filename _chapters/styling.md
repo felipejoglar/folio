@@ -1,4 +1,5 @@
 ---
+order: 4
 chapter: 3
 part: "Customization"
 title: "Customizing the look"

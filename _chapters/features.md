@@ -1,4 +1,5 @@
 ---
+order: 6
 chapter: 5
 part: "Customization"
 title: "Reader features"

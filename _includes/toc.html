@@ -1,4 +1,4 @@
-{%- assign chapters_by_part = site.chapters | sort: "chapter" | group_by: "part" -%}
+{%- assign chapters_by_part = site.chapters | sort: "order" | group_by: "part" -%}
 <div class="toc">
   {% for part in chapters_by_part %}
   <div class="toc__part">
