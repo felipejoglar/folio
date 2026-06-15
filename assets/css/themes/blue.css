@@ -1,0 +1,33 @@
+/*
+ * Blue theme — subtle cool tint over the default palette.
+ * Only the surface, text, link and code-background colors are overridden;
+ * everything else (type scale, syntax colors) is inherited from the default.
+ */
+
+/* Light surface (default + explicit light override). */
+:root,
+:root[data-theme="light"] {
+  --color-text: 23, 42, 58;
+  --color-background: 215, 230, 249;
+  --color-link: 30, 90, 168;
+  --color-code-background: 200, 220, 245;
+}
+
+/* Dark surface (system preference + explicit dark override). */
+@media(prefers-color-scheme: dark) {
+
+  :root:not([data-theme]) {
+    --color-text: 220, 230, 240;
+    --color-background: 10, 20, 38;
+    --color-link: 130, 178, 240;
+    --color-code-background: 18, 30, 52;
+  }
+
+}
+
+:root[data-theme="dark"] {
+  --color-text: 220, 230, 240;
+  --color-background: 10, 20, 38;
+  --color-link: 130, 178, 240;
+  --color-code-background: 18, 30, 52;
+}

@@ -1,0 +1,33 @@
+/*
+ * Sepia theme — warm, paper-like reading tint over the default palette.
+ * Only the surface, text, link and code-background colors are overridden;
+ * everything else (type scale, syntax colors) is inherited from the default.
+ */
+
+/* Light surface (default + explicit light override). */
+:root,
+:root[data-theme="light"] {
+  --color-text: 60, 49, 38;
+  --color-background: 238, 224, 198;
+  --color-link: 140, 90, 40;
+  --color-code-background: 230, 214, 184;
+}
+
+/* Dark surface (system preference + explicit dark override). */
+@media(prefers-color-scheme: dark) {
+
+  :root:not([data-theme]) {
+    --color-text: 232, 224, 210;
+    --color-background: 36, 29, 18;
+    --color-link: 220, 180, 130;
+    --color-code-background: 48, 39, 25;
+  }
+
+}
+
+:root[data-theme="dark"] {
+  --color-text: 232, 224, 210;
+  --color-background: 36, 29, 18;
+  --color-link: 220, 180, 130;
+  --color-code-background: 48, 39, 25;
+}

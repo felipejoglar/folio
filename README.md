@@ -59,6 +59,12 @@ matter.
 Edit `_config.yml` to set the book title, author, subtitle, language, and other
 options.
 
+Set `color_theme` to tint the whole site with a color theme — `default`, `blue`,
+`green`, `sepia`, `violet`, `rose`, `teal`, or `crimson` — on top of the
+built-in light/dark toggle. Use
+`random` to pick a different theme on every page load. See the
+[theming documentation](https://felipejoglar.github.io/folio/theming/) for details.
+
 ## Project structure
 
 ```

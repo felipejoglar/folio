@@ -1,0 +1,33 @@
+/*
+ * Rose theme — warm pink/magenta tint over the default palette.
+ * Only the surface, text, link and code-background colors are overridden;
+ * everything else (type scale, syntax colors) is inherited from the default.
+ */
+
+/* Light surface (default + explicit light override). */
+:root,
+:root[data-theme="light"] {
+  --color-text: 54, 30, 42;
+  --color-background: 249, 224, 235;
+  --color-link: 190, 50, 110;
+  --color-code-background: 244, 212, 226;
+}
+
+/* Dark surface (system preference + explicit dark override). */
+@media(prefers-color-scheme: dark) {
+
+  :root:not([data-theme]) {
+    --color-text: 238, 222, 230;
+    --color-background: 38, 14, 26;
+    --color-link: 240, 150, 190;
+    --color-code-background: 52, 22, 38;
+  }
+
+}
+
+:root[data-theme="dark"] {
+  --color-text: 238, 222, 230;
+  --color-background: 38, 14, 26;
+  --color-link: 240, 150, 190;
+  --color-code-background: 52, 22, 38;
+}

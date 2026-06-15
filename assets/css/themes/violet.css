@@ -1,0 +1,33 @@
+/*
+ * Violet theme — subtle purple tint over the default palette.
+ * Only the surface, text, link and code-background colors are overridden;
+ * everything else (type scale, syntax colors) is inherited from the default.
+ */
+
+/* Light surface (default + explicit light override). */
+:root,
+:root[data-theme="light"] {
+  --color-text: 40, 32, 55;
+  --color-background: 235, 223, 249;
+  --color-link: 130, 70, 170;
+  --color-code-background: 226, 212, 244;
+}
+
+/* Dark surface (system preference + explicit dark override). */
+@media(prefers-color-scheme: dark) {
+
+  :root:not([data-theme]) {
+    --color-text: 228, 222, 238;
+    --color-background: 28, 18, 42;
+    --color-link: 200, 160, 235;
+    --color-code-background: 38, 27, 55;
+  }
+
+}
+
+:root[data-theme="dark"] {
+  --color-text: 228, 222, 238;
+  --color-background: 28, 18, 42;
+  --color-link: 200, 160, 235;
+  --color-code-background: 38, 27, 55;
+}

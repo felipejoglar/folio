@@ -1,0 +1,33 @@
+/*
+ * Crimson theme — deep red / wine tint over the default palette.
+ * Only the surface, text, link and code-background colors are overridden;
+ * everything else (type scale, syntax colors) is inherited from the default.
+ */
+
+/* Light surface (default + explicit light override). */
+:root,
+:root[data-theme="light"] {
+  --color-text: 54, 26, 28;
+  --color-background: 249, 222, 222;
+  --color-link: 170, 45, 55;
+  --color-code-background: 244, 210, 210;
+}
+
+/* Dark surface (system preference + explicit dark override). */
+@media(prefers-color-scheme: dark) {
+
+  :root:not([data-theme]) {
+    --color-text: 238, 222, 222;
+    --color-background: 36, 14, 16;
+    --color-link: 240, 150, 150;
+    --color-code-background: 50, 22, 24;
+  }
+
+}
+
+:root[data-theme="dark"] {
+  --color-text: 238, 222, 222;
+  --color-background: 36, 14, 16;
+  --color-link: 240, 150, 150;
+  --color-code-background: 50, 22, 24;
+}

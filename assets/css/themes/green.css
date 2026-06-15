@@ -1,0 +1,33 @@
+/*
+ * Green theme — subtle warm-green tint over the default palette.
+ * Only the surface, text, link and code-background colors are overridden;
+ * everything else (type scale, syntax colors) is inherited from the default.
+ */
+
+/* Light surface (default + explicit light override). */
+:root,
+:root[data-theme="light"] {
+  --color-text: 28, 48, 38;
+  --color-background: 216, 240, 224;
+  --color-link: 30, 120, 80;
+  --color-code-background: 202, 232, 212;
+}
+
+/* Dark surface (system preference + explicit dark override). */
+@media(prefers-color-scheme: dark) {
+
+  :root:not([data-theme]) {
+    --color-text: 222, 234, 226;
+    --color-background: 9, 30, 18;
+    --color-link: 126, 209, 168;
+    --color-code-background: 16, 40, 27;
+  }
+
+}
+
+:root[data-theme="dark"] {
+  --color-text: 222, 234, 226;
+  --color-background: 9, 30, 18;
+  --color-link: 126, 209, 168;
+  --color-code-background: 16, 40, 27;
+}

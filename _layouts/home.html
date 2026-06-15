@@ -10,6 +10,29 @@ layout: default
   </div>
 </div>
 
+{% if site.cover_image %}
+
+<div class="content">
+  <div class="hero-cover">
+    <img src="{{ site.cover_image | relative_url }}" alt="{{ site.title }} cover">
+  </div>
+
+  <div class="hero-text" data-controller="bookmark" data-bookmark-id="{{ "/" | relative_url }}">
+    {{ content }}
+
+    {%- assign sorted_chapters = site.chapters | sort: "order" -%}
+    {%- assign first_chapter = sorted_chapters | first -%}
+    {% if first_chapter %}
+    <p><a class="button" data-bookmark-target="button" data-bookmark-continue-text="{{ site.resume.continue_text }}" href="{{ first_chapter.url | relative_url }}">{{ site.resume.start_text }}</a></p>
+    {% endif %}
+  </div>
+
+  {% include toc.html %}
+  {% include footer.html %}
+</div>
+
+{% else %}
+
 <div class="content" data-controller="bookmark" data-bookmark-id="{{ "/" | relative_url }}">
   {{ content }}
 
@@ -23,5 +46,7 @@ layout: default
 
   {% include footer.html %}
 </div>
+
+{% endif %}
 
 {% include sidebar-menu.html %}

@@ -19,6 +19,32 @@
   <link rel="stylesheet" href="{{ "/assets/css/components/theme-toggle.css" | relative_url }}">
   <link rel="stylesheet" href="{{ "/assets/css/utilities.css" | relative_url }}">
   <link rel="stylesheet" href="{{ "/assets/css/theme.css" | relative_url }}">
+  {% assign color_theme = site.color_theme | default: "default" %}
+  {% if color_theme == "random" %}
+  <script>
+    (function() {
+      var themes = [
+        "",
+        "{{ '/assets/css/themes/blue.css' | relative_url }}",
+        "{{ '/assets/css/themes/green.css' | relative_url }}",
+        "{{ '/assets/css/themes/sepia.css' | relative_url }}",
+        "{{ '/assets/css/themes/violet.css' | relative_url }}",
+        "{{ '/assets/css/themes/rose.css' | relative_url }}",
+        "{{ '/assets/css/themes/teal.css' | relative_url }}",
+        "{{ '/assets/css/themes/crimson.css' | relative_url }}"
+      ];
+      var href = themes[Math.floor(Math.random() * themes.length)];
+      if (href) {
+        var link = document.createElement('link');
+        link.rel = 'stylesheet';
+        link.href = href;
+        document.head.appendChild(link);
+      }
+    })();
+  </script>
+  {% elsif color_theme != "default" %}
+  <link rel="stylesheet" href="{{ "/assets/css/themes/" | append: color_theme | append: ".css" | relative_url }}">
+  {% endif %}
   <link rel="stylesheet" href="{{ "/assets/css/print.css" | relative_url }}">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">

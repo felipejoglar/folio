@@ -8,6 +8,18 @@ url: "https://felipejoglar.github.io"
 baseurl: ""
 lang: "en"
 
+# Color theme applied site-wide. The light/dark toggle still works on top.
+# Options: default, blue, green, sepia, violet, rose, teal, crimson
+# Use "random" to pick a different theme on every page load.
+color_theme: "random"
+
+# Cover image shown on the landing page. Set to a path relative to the site
+# root or baseurl (e.g. "/assets/img/cover.png"). When set, the landing page
+# displays a hero layout with the book info on the left and the image on the
+# right, similar to basecamp.com/shapeup. Leave commented or empty for the
+# default compact landing.
+cover_image: "/assets/img/theme-comparison.png"
+
 collections:
   chapters:
     output: true
