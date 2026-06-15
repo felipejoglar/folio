@@ -1,0 +1,39 @@
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="{{ "/assets/css/variables.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/reset.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/base.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/layout.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/components/button.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/components/icon.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/components/landing.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/components/intro.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/components/content.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/components/code.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/components/table.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/components/menu.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/components/book-info.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/components/toc.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/components/popover.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/components/warning.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/components/theme-toggle.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/utilities.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/theme.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/print.css" | relative_url }}">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/favicon-32.png' | relative_url }}">
+  <link rel="icon" href="{{ '/assets/favicon.ico' | relative_url }}" sizes="any">
+  <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <script>
+    (function() {
+      try {
+        var theme = localStorage.getItem('theme');
+        if (theme === 'dark' || theme === 'light') {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>

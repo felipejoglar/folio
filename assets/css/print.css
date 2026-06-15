@@ -1,0 +1,38 @@
+@media print {
+
+  :root {
+    --type-base: 1.5em;
+  }
+
+  h1 {
+    margin: 0;
+  }
+
+  img {
+    display: block;
+    max-height: 25em;
+    margin: 0 auto;
+  }
+
+  .hidden-print {
+    display: none !important;
+  }
+
+  pre.highlight,
+  .highlighter-rouge,
+  table {
+    break-inside: avoid;
+  }
+
+  pre.highlight {
+    border: 0.1rem solid rgb(var(--color-text));
+    background-color: transparent;
+    white-space: pre-wrap;
+  }
+
+  th,
+  td {
+    border-bottom: 0.1rem solid rgb(var(--color-text));
+  }
+
+}

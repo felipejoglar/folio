@@ -1,0 +1,44 @@
+title: "Folio"
+author: "Felipe Joglar"
+subtitle: "A Jekyll template for writing books"
+url: "https://felipejoglar.github.io"
+# Left empty so local development works at http://localhost:4000.
+# The GitHub Pages workflow injects the correct project path (/folio)
+# at build time via `--baseurl`, so deployment still resolves correctly.
+baseurl: ""
+lang: "en"
+
+collections:
+  chapters:
+    output: true
+    permalink: /:path/
+
+resume:
+  start_text: "Start reading →"
+  continue_text: "Continue from where you left off →"
+
+share:
+  enabled: true
+  url: "https://twitter.com/intent/tweet?text="
+
+back_link:
+  enabled: true
+  url: "https://github.com/felipejoglar/folio"
+  text: "GitHub"
+
+defaults:
+  - scope:
+      path: ""
+      type: "chapters"
+    values:
+      layout: "chapter"
+
+permalink: /:path/
+
+include:
+  - assets
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md

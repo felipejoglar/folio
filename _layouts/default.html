@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+{% include head.html %}
+<body>
+  <main id="main" class="wb">
+    <p class="warning">
+      <strong>Heads up!</strong> This page uses features your browser doesn&rsquo;t support. Try a modern browser like <a href="https://www.mozilla.org/firefox/new/" target="_blank" rel="noopener noreferrer">Firefox</a> or <a href="https://www.google.com/chrome/" target="_blank" rel="noopener noreferrer">Chrome</a> for the best experience.
+    </p>
+    {{ content }}
+  </main>
+  <button class="button theme-toggle hidden-print" id="theme-toggle" type="button" aria-label="Toggle dark mode">
+    <svg class="icon theme-toggle__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.39 5.39 0 0 1-7.54-7.54c-.44-.06-.9-.1-1.36-.1z"/></svg>
+    <svg class="icon theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm0 17a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0v-1a1 1 0 0 1 1-1zM4.22 4.22a1 1 0 0 1 1.42 0l.7.7a1 1 0 1 1-1.42 1.42l-.7-.7a1 1 0 0 1 0-1.42zM17.66 17.66a1 1 0 0 1 1.42 0l.7.7a1 1 0 0 1-1.42 1.42l-.7-.7a1 1 0 0 1 0-1.42zM2 12a1 1 0 0 1 1-1h1a1 1 0 1 1 0 2H3a1 1 0 0 1-1-1zm18 0a1 1 0 0 1 1-1h1a1 1 0 1 1 0 2h-1a1 1 0 0 1-1-1zM4.22 19.78a1 1 0 0 1 0-1.42l.7-.7a1 1 0 1 1 1.42 1.42l-.7.7a1 1 0 0 1-1.42 0zM17.66 6.34a1 1 0 0 1 0-1.42l.7-.7a1 1 0 1 1 1.42 1.42l-.7.7a1 1 0 0 1-1.42 0z"/></svg>
+  </button>
+  <script src="{{ "/assets/js/menu.js" | relative_url }}" defer></script>
+  <script src="{{ "/assets/js/theme-toggle.js" | relative_url }}" defer></script>
+  <script src="{{ "/assets/js/bookmark.js" | relative_url }}" defer></script>
+  <script src="{{ "/assets/js/share-popover.js" | relative_url }}" defer></script>
+</body>
+</html>

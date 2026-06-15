@@ -1,0 +1,39 @@
+.hidden {
+  display: none;
+}
+
+.sr-only {
+  border: 0;
+  clip: rect(0 0 0 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+}
+
+.page-break {
+  page-break-before: always;
+}
+
+.linebreak {
+  display: none;
+}
+
+.anchor-link {
+  display: inline-block;
+  width: 0;
+  opacity: 0;
+  margin-left: 0.125em;
+  transition: opacity 0.2s ease-in-out 0.1s;
+  text-decoration: none;
+}
+
+@media screen and (min-width: 50em) {
+
+  .linebreak {
+    display: block;
+  }
+
+}

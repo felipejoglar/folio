@@ -1,0 +1,46 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5em 0.75em;
+  border: 0.2rem solid rgb(var(--color-link));
+  background-color: rgb(var(--color-link));
+  color: rgb(var(--color-background));
+  border-radius: 1.25em;
+  font-size: inherit;
+  font-family: inherit;
+  font-weight: bold;
+  line-height: 1.25;
+  cursor: pointer;
+  outline: none;
+  text-decoration: none;
+}
+
+.button:hover,
+.button:active,
+.button:visited {
+  color: rgb(var(--color-background));
+}
+
+.button:focus-visible {
+  outline: 0.2rem solid rgb(var(--color-background));
+  outline-offset: 0.2rem;
+}
+
+.button .icon path {
+  fill: rgb(var(--color-background));
+}
+
+.button--reversed {
+  background-color: transparent;
+  border: 0;
+}
+
+.button--reversed .icon path {
+  fill: rgb(var(--color-text));
+}
+
+.button--reversed:hover,
+.button--reversed:active,
+.button--reversed:visited {
+  background-color: transparent;
+}

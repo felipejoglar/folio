@@ -1,0 +1,30 @@
+{%- assign chapters_by_part = site.chapters | sort: "chapter" | group_by: "part" -%}
+<div class="toc">
+  {% for part in chapters_by_part %}
+  <div class="toc__part">
+    {% if part.name != "" and part.name != "Preface" %}
+    <h2 class="toc__part-title">{{ part.name }}</h2>
+    {% else %}
+    <hr>
+    <h2 class="toc__part-title sr-only">{{ part.name }}</h2>
+    {% endif %}
+    <ul class="toc__chapters">
+      {% for c in part.items %}
+      <li class="toc__chapter">
+        {% if c.chapter %}
+        <p class="toc__chapter-number">Chapter {{ c.chapter }}</p>
+        {% endif %}
+        <h3 class="toc__chapter-title"><a href="{{ c.url | relative_url }}">{{ c.title }}</a></h3>
+        {% if c.sections %}
+        <ul class="toc__sections">
+          {% for section in c.sections %}
+          <li class="toc__section"><a href="{{ c.url | relative_url }}#{{ section | slugify }}">{{ section }}</a></li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+</div>

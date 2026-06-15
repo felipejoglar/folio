@@ -1,0 +1,8 @@
+<div class="book-info">
+  {% if site.back_link.enabled %}
+  <p class="book-info__back"><a href="{{ site.back_link.url | default: '/' | relative_url }}"><em>Back to {{ site.back_link.text | default: site.title }}</em></a></p>
+  {% endif %}
+  <h1 class="book-info__title"><a href="{{ "/" | relative_url }}">{{ site.title }}</a></h1>
+  <p class="book-info__subtitle">{{ site.subtitle }}</p>
+  <p class="book-info__author">by {{ site.author }}</p>
+</div>

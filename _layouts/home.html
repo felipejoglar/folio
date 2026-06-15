@@ -1,0 +1,27 @@
+---
+layout: default
+---
+
+<div class="intro">
+  <div class="intro__content">
+    {% if site.back_link.enabled %}
+    <p class="book-info__back"><a href="{{ site.back_link.url | default: '/' | relative_url }}"><em>&larr; {{ site.back_link.text | default: site.title }}</em></a></p>
+    {% endif %}
+  </div>
+</div>
+
+<div class="content" data-controller="bookmark" data-bookmark-id="{{ "/" | relative_url }}">
+  {{ content }}
+
+  {%- assign sorted_chapters = site.chapters | sort: "chapter" -%}
+  {%- assign first_chapter = sorted_chapters | where_exp: "c", "c.chapter" | first -%}
+  {% if first_chapter %}
+  <p><a class="button" data-bookmark-target="button" data-bookmark-continue-text="{{ site.resume.continue_text }}" href="{{ first_chapter.url | relative_url }}">{{ site.resume.start_text }}</a></p>
+  {% endif %}
+
+  {% include toc.html %}
+
+  {% include footer.html %}
+</div>
+
+{% include sidebar-menu.html %}

@@ -1,0 +1,17 @@
+.icon {
+  width: 2rem;
+  height: 2rem;
+}
+
+.icon path {
+  fill: rgb(var(--color-text));
+}
+
+.icon--x {
+  width: 2.25rem;
+  height: 2.25rem;
+}
+
+.icon--x path {
+  fill: rgb(var(--color-background));
+}

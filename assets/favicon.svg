@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <style>
+    .page { fill: none; stroke: #1d2d35; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+    .line { stroke: #1d2d35; stroke-width: 2; stroke-linecap: round; }
+    @media (prefers-color-scheme: dark) {
+      .page, .line { stroke: #e2e8eb; }
+    }
+  </style>
+  <!-- Folio: page with folded top-right corner -->
+  <path class="page" d="M7 4 h13 l5 5 v19 h-18 z" />
+  <path class="page" d="M20 4 v5 h5" />
+  <line class="line" x1="11" y1="16" x2="20" y2="16" />
+  <line class="line" x1="11" y1="21" x2="20" y2="21" />
+</svg>
