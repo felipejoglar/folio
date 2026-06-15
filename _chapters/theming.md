@@ -14,6 +14,8 @@ or let the page follow their device setting, and their choice is remembered on
 their next visit. This chapter shows how that works for readers and how to change
 the colors.
 
+![Light and dark theme comparison]({{ site.baseurl }}/assets/img/theme-toggle.png)
+
 ## Using the toggle
 
 Every page has a theme button (the sun/moon icon in the corner). Clicking it

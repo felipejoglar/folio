@@ -14,6 +14,8 @@ sections:
 Folio adds a few conveniences for your readers on top of the static content. Most
 work automatically; the ones that need configuration are set in `_config.yml`.
 
+![Folio chapter with sidebar open]({{ site.baseurl }}/assets/img/hero-chapter.png)
+
 ## The sidebar menu
 
 The table of contents opens from the `☰` button in the top-left corner of every
@@ -41,6 +43,8 @@ resume:
 When a reader selects some text, a small share button appears above it. Clicking
 it opens a pre-filled post containing the quoted text and a link back to the
 page.
+
+![Share on selection popover]({{ site.baseurl }}/assets/img/share-selection.png)
 
 Turn it on or off and choose the destination in `_config.yml`:
 

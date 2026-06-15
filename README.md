@@ -8,6 +8,12 @@ A clean, minimal [Jekyll](https://jekyllrb.com/) template for writing and publis
 
 📖 **[Read the documentation](https://felipejoglar.github.io/folio/)** — built with Folio itself.
 
+<p align="center">
+  <img src="assets/img/cover.png" alt="Folio book cover page" width="640">
+  <br>
+  <em>The Folio landing page with cover, resume bookmark, and start-reading button.</em>
+</p>
+
 ## Features
 
 - 📖 Chapter-based content using a Jekyll collection

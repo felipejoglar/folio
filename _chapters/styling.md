@@ -16,6 +16,8 @@ Folio uses plain CSS with no framework and no build step, so customizing the
 look means editing a couple of small files and refreshing the page. This chapter
 covers the changes you are most likely to want.
 
+![Folio chapter rendered with default styling]({{ site.baseurl }}/assets/img/styling-variants.png)
+
 ## Where the styles live
 
 All stylesheets are in `assets/css/`. You rarely need to touch most of them; for
