@@ -1,0 +1,30 @@
+.error {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  text-align: center;
+}
+
+.error__code {
+  margin: 0;
+  font-size: var(--type-xxxx-large);
+  font-weight: bold;
+  line-height: 1;
+  color: rgb(var(--color-link));
+}
+
+.error__title {
+  margin: 0.25em 0 0 0;
+}
+
+.error__message {
+  margin: 0.5em 0 0 0;
+  color: rgb(var(--color-text));
+}
+
+.error__action {
+  margin: 2em 0 0 0;
+}
