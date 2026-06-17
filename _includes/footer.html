@@ -1,3 +1,10 @@
 <footer class="footer hidden-print">
-  <p class="footer__copyright"><em>Copyright &copy; {{ site.time | date: '%Y' }} {{ site.author }}. All rights reserved.</em></p>
+  {% if site.footer.text and site.footer.text != "" %}
+    <p class="footer__text">{{ site.footer.text }}</p>
+  {% endif %}
+  {% if site.footer.copyright and site.footer.copyright != "" %}
+    {% assign current_year = site.time | date: '%Y' %}
+    {% assign copyright = site.footer.copyright | replace: '%year%', current_year | replace: '%author%', site.author %}
+    <p class="footer__copyright"><em>{{ copyright }}</em></p>
+  {% endif %}
 </footer>

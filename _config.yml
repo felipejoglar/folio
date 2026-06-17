@@ -38,6 +38,14 @@ back_link:
   url: "https://github.com/felipejoglar/folio"
   text: "GitHub"
 
+# Footer shown at the bottom of every page. `text` is an optional intro
+# paragraph (supports HTML, e.g. links) and `copyright` is the line below it.
+# In `copyright`, %year% is replaced with the current year and
+# %author% with the site author. Leave `text` empty to hide the paragraph.
+footer:
+  text: '<a href="https://github.com/felipejoglar/folio" target="_blank">Folio</a> is a Jekyll template for writing and publishing technical books on the web. It is inspired by the visual style of Shape Up and Getting Real by 37signals: a clean, reader-first layout focused on long-form prose.'
+  copyright: "Copyright © %year% %author%. Released under the MIT License."
+
 defaults:
   - scope:
       path: ""

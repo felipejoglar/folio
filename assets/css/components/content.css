@@ -12,6 +12,11 @@
   border-top: 0.1rem solid rgb(var(--color-text));
 }
 
+.footer__text {
+  font-size: var(--type-small);
+  margin: 0 0 0.75em 0;
+}
+
 .footer__copyright {
   font-size: var(--type-x-small);
 }
